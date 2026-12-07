@@ -33,19 +33,19 @@ COMMAND = "./profile.sh --live"
 
 LINES = [  # (clave, valor)
     ("nombre", "Joanna Carrión"),
-    ("formación", "Ingeniería Electrónica"),
-    ("enfoque", "Data Analytics & Business Intelligence"),
-    ("stack", "Python · SQL · Power BI · MATLAB"),
+    ("rol", "Supervisora S4A · Osinergmin"),
+    ("formación", "Bachiller en Ing. Electrónica · UPC"),
+    ("maestrías", "Ciencia de Datos · Energías Renovables"),
+    ("stack", "Python · SQL · R · Power BI · BigQuery"),
     ("ml / ia", "TensorFlow · PyTorch · Redes Neuronales"),
-    ("intereses", "Visión por Computadora · Señales · Embebidos"),
-    ("aprendiendo", "IA · Power BI · HTML / CSS"),
+    ("aprendiendo", "MongoDB · Plotly Dash · Energía Solar"),
     ("estado", "abierta a colaborar"),  # la última lleva un punto verde que late
 ]
 
 TILES = [  # (número, etiqueta)
-    ("3", "proyectos"),
-    ("10+", "tecnologías"),
-    ("4", "intereses"),
+    ("4", "proyectos"),
+    ("15+", "tecnologías"),
+    ("2", "maestrías"),
 ]
 
 PHOTO = os.path.join(ASSETS, "foto.png")
